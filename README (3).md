@@ -2,8 +2,8 @@
 
 ### Operating Systems Laboratory — Capstone Project
 
-**Student Name:** Aman  
-**Roll Number:** 2401010261  
+**Student Name:** Gaurav Gupta 
+**Roll Number:** 2401010279  
 **Course:** Operating Systems  
 **Technology:** Python 3 and Bash
 
